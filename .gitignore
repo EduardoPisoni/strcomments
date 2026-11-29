@@ -26,3 +26,11 @@ dist-ssr
 # Local reference material (v1 code and planning notes)
 old/
 notes/
+
+# Firebase CLI cache
+.firebase/
+
+# Firebase agent skills installed by the Firebase CLI (kept locally, not part of the app)
+.agents/
+.claude/skills/
+skills-lock.json

@@ -4,7 +4,7 @@
 
 **STRComments** is a web tool that generates consistent, well-formatted comments for code and SQL. Write your text, pick a comment type and style, and copy the result straight into your code.
 
-🔗 **Live:** https://strcomments.web.app/ (still serving v1; v2 is being developed in this repository)
+🔗 **Live:** https://strcomments.web.app/
 
 ---
 
@@ -90,7 +90,7 @@ Example with `--`:
 | Unit tests | Vitest |
 | End-to-end tests | Playwright *(planned)* |
 | Hosting | Firebase Hosting |
-| CI/CD | GitHub Actions *(planned)* |
+| CI/CD | GitHub Actions |
 
 ---
 
@@ -141,6 +141,17 @@ npm run build
 
 ---
 
+## ☁️ Deployment
+
+The site is hosted on Firebase Hosting and deployed by GitHub Actions:
+
+- **Push to `main`**: tests run, the app is built and published to production ([`deploy.yml`](.github/workflows/deploy.yml)). If a test fails, nothing is deployed.
+- **Pull request**: the same checks run and the build is published to a temporary preview channel, with the URL posted on the PR ([`firebase-hosting-pull-request.yml`](.github/workflows/firebase-hosting-pull-request.yml)).
+
+Both workflows authenticate with the `FIREBASE_SERVICE_ACCOUNT_STRCOMMENTS` repository secret.
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] Title Block
@@ -152,7 +163,7 @@ npm run build
 - [ ] **Table** and **List** types
 - [ ] Accessibility: full keyboard and screen reader review
 - [ ] End-to-end tests with Playwright
-- [ ] CI and automatic deploys to Firebase Hosting with GitHub Actions
+- [x] CI and automatic deploys to Firebase Hosting with GitHub Actions
 - [ ] VS Code extension reusing the `core`
 
 ---
