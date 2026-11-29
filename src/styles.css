@@ -1,0 +1,256 @@
+:root {
+  --font-mono: 'Inconsolata', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --font-sans: 'Inconsolata', ui-monospace, Consolas, monospace;
+
+  --bg: #e7eff6;
+  --surface: #ffffff;
+  --text: #212529;
+  --text-muted: #5b6672;
+  --border: #c9d8e6;
+  --accent: #4b86b4;
+  --accent-strong: #2a4d69;
+  --accent-soft: #d7e6f3;
+  --on-accent: #ffffff;
+  --focus: #63ace5;
+  --header-bg: #4b86b4;
+  --footer-bg: #2a4d69;
+  --code-bg: #ffffff;
+  --code-text: #212529;
+  --shadow: 0 2px 8px rgb(0 0 0 / 12%);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1a24;
+    --surface: #172634;
+    --text: #e3ecf4;
+    --text-muted: #9aabbb;
+    --border: #2b4054;
+    --accent: #63ace5;
+    --accent-strong: #adcbe3;
+    --accent-soft: #1d3a52;
+    --on-accent: #0f1a24;
+    --focus: #adcbe3;
+    --header-bg: #1d3a52;
+    --footer-bg: #13222f;
+    --code-bg: #0b141c;
+    --code-text: #e3ecf4;
+    --shadow: 0 2px 8px rgb(0 0 0 / 40%);
+
+    color-scheme: dark;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header */
+.site-header {
+  padding: 20px 0;
+  background: var(--header-bg);
+  box-shadow: var(--shadow);
+  color: #fff;
+}
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 32px;
+  font-weight: 500;
+}
+.brand-mark {
+  font-size: 16px;
+  opacity: 0.85;
+}
+.brand-highlight {
+  font-size: 42px;
+  font-weight: 800;
+}
+.tagline {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  flex: 1;
+  padding-top: 40px;
+  padding-bottom: 48px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 24px;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .brand-highlight {
+    font-size: 34px;
+  }
+  .tagline {
+    font-size: 16px;
+  }
+}
+
+/* Panels */
+.section-title {
+  margin-bottom: 0;
+  padding: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+.type-picker .section-title {
+  margin-bottom: 16px;
+}
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Form */
+.input {
+  display: block;
+  width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 1.4;
+  resize: vertical;
+}
+.input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 12px;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.option input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.btn-primary:not(:disabled):hover {
+  background: var(--accent-strong);
+  color: var(--bg);
+}
+.btn-link {
+  padding: 8px 4px;
+  background: none;
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  padding: 28px 0;
+  background: var(--footer-bg);
+  color: rgb(255 255 255 / 85%);
+  text-align: center;
+}
+.site-footer a {
+  color: #fff;
+  font-weight: 700;
+}

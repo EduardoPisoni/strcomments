@@ -1,0 +1,450 @@
+[
+  {
+    "input": "Section title",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|          Section title           |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "Section title",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|          SECTION TITLE           |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "Section title",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|                                  |\r\n|          Section title           |\r\n|                                  |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "Section title",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|                                  |\r\n|          SECTION TITLE           |\r\n|                                  |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "Hi",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------|\r\n|          Hi          |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "Hi",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------|\r\n|          HI          |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "Hi",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------|\r\n|                      |\r\n|          Hi          |\r\n|                      |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "Hi",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------|\r\n|                      |\r\n|          HI          |\r\n|                      |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "A",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------|\r\n|          A           |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "A",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------|\r\n|          A           |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "A",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------|\r\n|                      |\r\n|          A           |\r\n|                      |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "A",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------|\r\n|                      |\r\n|          A           |\r\n|                      |\r\n|----------------------|\r\n*/"
+  },
+  {
+    "input": "Hello",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          Hello           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hello",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          HELLO           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hello",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          Hello           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hello",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          HELLO           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Even",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|------------------------|\r\n|          Even          |\r\n|------------------------|\r\n*/"
+  },
+  {
+    "input": "Even",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|------------------------|\r\n|          EVEN          |\r\n|------------------------|\r\n*/"
+  },
+  {
+    "input": "Even",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|------------------------|\r\n|                        |\r\n|          Even          |\r\n|                        |\r\n|------------------------|\r\n*/"
+  },
+  {
+    "input": "Even",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|------------------------|\r\n|                        |\r\n|          EVEN          |\r\n|                        |\r\n|------------------------|\r\n*/"
+  },
+  {
+    "input": "Odd!!",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          Odd!!           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Odd!!",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          ODD!!           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Odd!!",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          Odd!!           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Odd!!",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          ODD!!           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hi\nHello",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|            Hi            |\r\n|          Hello           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hi\nHello",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|            HI            |\r\n|          HELLO           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hi\nHello",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|            Hi            |\r\n|          Hello           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Hi\nHello",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|            HI            |\r\n|          HELLO           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "Exemple of Title\nMuch lines as you want",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|------------------------------------------|\r\n|             Exemple of Title             |\r\n|          Much lines as you want          |\r\n|------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "Exemple of Title\nMuch lines as you want",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|------------------------------------------|\r\n|             EXEMPLE OF TITLE             |\r\n|          MUCH LINES AS YOU WANT          |\r\n|------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "Exemple of Title\nMuch lines as you want",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|------------------------------------------|\r\n|                                          |\r\n|             Exemple of Title             |\r\n|          Much lines as you want          |\r\n|                                          |\r\n|------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "Exemple of Title\nMuch lines as you want",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|------------------------------------------|\r\n|                                          |\r\n|             EXEMPLE OF TITLE             |\r\n|          MUCH LINES AS YOU WANT          |\r\n|                                          |\r\n|------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "   padded with spaces   ",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------------|\r\n|          padded with spaces          |\r\n|--------------------------------------|\r\n*/"
+  },
+  {
+    "input": "   padded with spaces   ",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------------|\r\n|          PADDED WITH SPACES          |\r\n|--------------------------------------|\r\n*/"
+  },
+  {
+    "input": "   padded with spaces   ",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------------|\r\n|                                      |\r\n|          padded with spaces          |\r\n|                                      |\r\n|--------------------------------------|\r\n*/"
+  },
+  {
+    "input": "   padded with spaces   ",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------------|\r\n|                                      |\r\n|          PADDED WITH SPACES          |\r\n|                                      |\r\n|--------------------------------------|\r\n*/"
+  },
+  {
+    "input": "first\n\nthird",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          first           |\r\n|                          |\r\n|          third           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "first\n\nthird",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------|\r\n|          FIRST           |\r\n|                          |\r\n|          THIRD           |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "first\n\nthird",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          first           |\r\n|                          |\r\n|          third           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "first\n\nthird",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------|\r\n|                          |\r\n|          FIRST           |\r\n|                          |\r\n|          THIRD           |\r\n|                          |\r\n|--------------------------|\r\n*/"
+  },
+  {
+    "input": "windows\r\nline breaks",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------|\r\n|            windows             |\r\n|          line breaks           |\r\n|--------------------------------|\r\n*/"
+  },
+  {
+    "input": "windows\r\nline breaks",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------|\r\n|            WINDOWS             |\r\n|          LINE BREAKS           |\r\n|--------------------------------|\r\n*/"
+  },
+  {
+    "input": "windows\r\nline breaks",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------|\r\n|                                |\r\n|            windows             |\r\n|          line breaks           |\r\n|                                |\r\n|--------------------------------|\r\n*/"
+  },
+  {
+    "input": "windows\r\nline breaks",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------|\r\n|                                |\r\n|            WINDOWS             |\r\n|          LINE BREAKS           |\r\n|                                |\r\n|--------------------------------|\r\n*/"
+  },
+  {
+    "input": "açúcar e café",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|          açúcar e café           |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "açúcar e café",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|          AÇÚCAR E CAFÉ           |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "açúcar e café",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|                                  |\r\n|          açúcar e café           |\r\n|                                  |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "açúcar e café",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------|\r\n|                                  |\r\n|          AÇÚCAR E CAFÉ           |\r\n|                                  |\r\n|----------------------------------|\r\n*/"
+  },
+  {
+    "input": "SELECT * FROM users WHERE id = 1",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------------------------|\r\n|          SELECT * FROM users WHERE id = 1          |\r\n|----------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "SELECT * FROM users WHERE id = 1",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|----------------------------------------------------|\r\n|          SELECT * FROM USERS WHERE ID = 1          |\r\n|----------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "SELECT * FROM users WHERE id = 1",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------------------------|\r\n|                                                    |\r\n|          SELECT * FROM users WHERE id = 1          |\r\n|                                                    |\r\n|----------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "SELECT * FROM users WHERE id = 1",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|----------------------------------------------------|\r\n|                                                    |\r\n|          SELECT * FROM USERS WHERE ID = 1          |\r\n|                                                    |\r\n|----------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "A much longer title line that is quite a bit wider than the others\nshort",
+    "options": {
+      "uppercase": false,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------------------------------------------------------------|\r\n|          A much longer title line that is quite a bit wider than the others          |\r\n|                                        short                                         |\r\n|--------------------------------------------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "A much longer title line that is quite a bit wider than the others\nshort",
+    "options": {
+      "uppercase": true,
+      "whiteLines": false
+    },
+    "output": "/*\r\n|--------------------------------------------------------------------------------------|\r\n|          A MUCH LONGER TITLE LINE THAT IS QUITE A BIT WIDER THAN THE OTHERS          |\r\n|                                        SHORT                                         |\r\n|--------------------------------------------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "A much longer title line that is quite a bit wider than the others\nshort",
+    "options": {
+      "uppercase": false,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------------------------------------------------------------|\r\n|                                                                                      |\r\n|          A much longer title line that is quite a bit wider than the others          |\r\n|                                        short                                         |\r\n|                                                                                      |\r\n|--------------------------------------------------------------------------------------|\r\n*/"
+  },
+  {
+    "input": "A much longer title line that is quite a bit wider than the others\nshort",
+    "options": {
+      "uppercase": true,
+      "whiteLines": true
+    },
+    "output": "/*\r\n|--------------------------------------------------------------------------------------|\r\n|                                                                                      |\r\n|          A MUCH LONGER TITLE LINE THAT IS QUITE A BIT WIDER THAN THE OTHERS          |\r\n|                                        SHORT                                         |\r\n|                                                                                      |\r\n|--------------------------------------------------------------------------------------|\r\n*/"
+  }
+]
