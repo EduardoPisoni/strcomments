@@ -17,6 +17,7 @@
   --code-bg: #ffffff;
   --code-text: #212529;
   --shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  --warning: #9a5b00;
 
   color-scheme: light;
 }
@@ -38,6 +39,7 @@
     --code-bg: #0b141c;
     --code-text: #e3ecf4;
     --shadow: 0 2px 8px rgb(0 0 0 / 40%);
+    --warning: #f0b45a;
 
     color-scheme: dark;
   }
@@ -192,11 +194,68 @@ p {
   outline-offset: 1px;
 }
 
+.notice {
+  margin-top: 8px;
+  color: var(--warning);
+  font-size: 14px;
+}
+.notice:empty {
+  display: none;
+}
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin-top: 16px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.field-label {
+  font-weight: 600;
+}
+.field-hint {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.select,
+.number {
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.select {
+  max-width: 100%;
+}
+.number {
+  width: 80px;
+}
+.number:disabled {
+  opacity: 0.5;
+}
+.select:focus-visible,
+.number:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+.width-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .options {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
-  margin-top: 12px;
+  margin-top: 16px;
 }
 .option {
   display: flex;
