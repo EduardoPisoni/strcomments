@@ -1,24 +1,24 @@
 # /\*/ STRComments /\*/
 
-> // Crie comentários estruturados para o seu código //
+> // Create structured comments for your code //
 
-**STRComments** é uma ferramenta web que gera comentários padronizados e bem formatados para código e SQL. Você escreve o texto, escolhe o tipo e o estilo do comentário e copia o resultado pronto para colar no código.
+**STRComments** is a web tool that generates consistent, well-formatted comments for code and SQL. Write your text, pick a comment type and style, and copy the result straight into your code.
 
-🔗 **Produção:** https://strcomments.web.app/ (ainda servindo a v1; a v2 está em desenvolvimento neste repositório)
-
----
-
-## 📌 Por que existe
-
-Em scripts SQL longos, procedures e arquivos de código com muitas seções, comentários desalinhados dificultam a leitura. O STRComments padroniza esses blocos com um clique, deixando o código mais fácil de navegar e de revisar.
+🔗 **Live:** https://strcomments.web.app/ (still serving v1; v2 is being developed in this repository)
 
 ---
 
-## ✨ Funcionalidades
+## 📌 Why it exists
 
-### Tipos de comentário
+In long SQL scripts, stored procedures and code files with many sections, misaligned comments make the code hard to read. STRComments standardizes these blocks in one click, making code easier to navigate and review.
 
-**Title Block**: título de seção centralizado em uma caixa
+---
+
+## ✨ Features
+
+### Comment types
+
+**Title Block**: a section title centered in a box
 
 ```sql
 /*
@@ -28,7 +28,7 @@ Em scripts SQL longos, procedures e arquivos de código com muitas seções, com
 */
 ```
 
-**Table**: cabeçalho com autor, data e propósito *(em breve)*
+**Table**: a header with author, date and purpose *(coming soon)*
 
 ```sql
 ------------------------
@@ -38,7 +38,7 @@ Em scripts SQL longos, procedures e arquivos de código com muitas seções, com
 ------------------------
 ```
 
-**List**: cabeçalho em formato de lista *(em breve)*
+**List**: a header in list format *(coming soon)*
 
 ```sql
 --
@@ -50,9 +50,9 @@ Em scripts SQL longos, procedures e arquivos de código com muitas seções, com
 --
 ```
 
-### Estilos de comentário
+### Comment styles
 
-| Estilo | Linguagens |
+| Style | Languages |
 |---|---|
 | `/* */` | SQL, JavaScript, TypeScript, C, Java, CSS, PHP |
 | `--` | SQL, Lua, Haskell |
@@ -60,7 +60,7 @@ Em scripts SQL longos, procedures e arquivos de código com muitas seções, com
 | `#` | Python, Shell, Ruby, YAML |
 | `<!-- -->` | HTML, XML, Markdown |
 
-Exemplo com `--`:
+Example with `--`:
 
 ```sql
 -- |----------------------------------|
@@ -68,74 +68,74 @@ Exemplo com `--`:
 -- |----------------------------------|
 ```
 
-### Opções
+### Options
 
-- **Resultado ao vivo**: o comentário é atualizado enquanto você digita
-- **Multilinha**: aceita quantas linhas forem necessárias
-- **UPPERCASE**: converte o texto para maiúsculas
-- **White lines**: adiciona linhas em branco ao redor do texto
-- **Max width**: quebra o texto para que nenhuma linha passe da largura escolhida (80 colunas por padrão)
-- **Proteção do comentário**: sequências que encerrariam o comentário antes da hora, como `*/` ou `-->`, são separadas (`* /`, `-- >`) e a interface avisa
-- **Copy** e **Clear**
-- As opções escolhidas ficam salvas no navegador, e o tipo de comentário fica na URL (`?type=block`)
+- **Live result**: the comment updates as you type
+- **Multiline**: as many lines as you need
+- **UPPERCASE**: converts the text to uppercase
+- **White lines**: adds blank lines around the text
+- **Max width**: wraps the text so no line exceeds the chosen width (80 columns by default)
+- **Comment protection**: sequences that would end the comment early, like `*/` or `-->`, are broken up (`* /`, `-- >`) and the interface warns you
+- **Copy** and **Clear**
+- Your options are saved in the browser, and the comment type is kept in the URL (`?type=block`)
 
 ---
 
 ## 🛠️ Stack
 
-| Camada | Tecnologia |
+| Layer | Technology |
 |---|---|
 | Interface | Vue 3 + TypeScript + Vite |
-| Lógica de formatação | TypeScript puro (`src/core`) |
-| Testes unitários | Vitest |
-| Testes end-to-end | Playwright *(planejado)* |
-| Hospedagem | Firebase Hosting |
-| CI/CD | GitHub Actions *(planejado)* |
+| Formatting logic | Plain TypeScript (`src/core`) |
+| Unit tests | Vitest |
+| End-to-end tests | Playwright *(planned)* |
+| Hosting | Firebase Hosting |
+| CI/CD | GitHub Actions *(planned)* |
 
 ---
 
-## 📁 Estrutura do projeto
+## 📁 Project structure
 
 ```
 strcomments/
 ├── src/
-│   ├── core/              # Funções puras que geram os comentários, sem dependência de UI
+│   ├── core/              # Pure functions that generate the comments, no UI dependencies
 │   │   ├── block.ts       # Title Block
-│   │   ├── styles.ts      # Estilos de comentário e proteção contra */ e -->
-│   │   └── text.ts        # Divisão e quebra de linhas
-│   ├── components/        # Componentes Vue
+│   │   ├── styles.ts      # Comment styles and */ / --> protection
+│   │   └── text.ts        # Line splitting and wrapping
+│   ├── components/        # Vue components
 │   ├── App.vue
-│   ├── commentTypes.ts    # Tipos de comentário exibidos na interface
-│   ├── preferences.ts     # Opções salvas no navegador
-│   └── urlState.ts        # Tipo de comentário na URL
-├── tests/                 # Testes do core com Vitest
-│   └── fixtures/          # Saídas de referência geradas pela v1
-└── scripts/               # Scripts de apoio ao desenvolvimento
+│   ├── commentTypes.ts    # Comment types shown in the interface
+│   ├── preferences.ts     # Options saved in the browser
+│   └── urlState.ts        # Comment type in the URL
+├── tests/                 # Core tests with Vitest
+│   └── fixtures/          # Reference output generated by v1
+└── scripts/               # Development helper scripts
 ```
 
-O `core` não depende da interface. Isso permite testar a formatação de forma isolada e reaproveitá-la em outros lugares, como uma extensão para VS Code.
+The `core` doesn't depend on the interface. This makes the formatting easy to test in isolation and to reuse elsewhere, such as a VS Code extension.
 
-### Compatibilidade com a v1
+### v1 compatibility
 
-O Title Block da v2 gera exatamente a mesma saída da v1 (com as opções padrão). Isso é garantido por testes que comparam o `core` com saídas capturadas da própria v1, em [`tests/fixtures/v1-block.json`](tests/fixtures/v1-block.json).
+The v2 Title Block produces exactly the same output as v1 (with default options). Tests guarantee this by comparing the `core` against output captured from v1 itself, in [`tests/fixtures/v1-block.json`](tests/fixtures/v1-block.json).
 
 ---
 
-## 🚀 Rodando localmente
+## 🚀 Running locally
 
-**Pré-requisito:** Node.js 20+
+**Requirement:** Node.js 20+
 
 ```bash
-# Instalar dependências
+# Install dependencies
 npm install
 
-# Rodar em modo de desenvolvimento
+# Start the dev server
 npm run dev
 
-# Testes unitários
+# Unit tests
 npm test
 
-# Build de produção (inclui checagem de tipos)
+# Production build (includes type checking)
 npm run build
 ```
 
@@ -144,19 +144,19 @@ npm run build
 ## 🗺️ Roadmap
 
 - [x] Title Block
-- [x] Opções UPPERCASE e White lines
-- [x] Reescrita em Vue 3 + TypeScript
-- [x] `core` com testes, incluindo compatibilidade com a v1
-- [x] Estilos de comentário `/* */`, `--`, `//`, `#` e `<!-- -->`
-- [x] Largura máxima com quebra de linha
-- [ ] Tipos **Table** e **List**
-- [ ] Acessibilidade: revisão completa de navegação por teclado e leitores de tela
-- [ ] Testes end-to-end com Playwright
-- [ ] CI e deploy automático no Firebase Hosting com GitHub Actions
-- [ ] Extensão para VS Code reaproveitando o `core`
+- [x] UPPERCASE and White lines options
+- [x] Rewrite in Vue 3 + TypeScript
+- [x] Tested `core`, including v1 compatibility
+- [x] `/* */`, `--`, `//`, `#` and `<!-- -->` comment styles
+- [x] Max width with line wrapping
+- [ ] **Table** and **List** types
+- [ ] Accessibility: full keyboard and screen reader review
+- [ ] End-to-end tests with Playwright
+- [ ] CI and automatic deploys to Firebase Hosting with GitHub Actions
+- [ ] VS Code extension reusing the `core`
 
 ---
 
-## 👤 Autor
+## 👤 Author
 
-Criado por **Eduardo Pisoni**: [LinkedIn](https://www.linkedin.com/in/eduardo-pisoni/)
+Created by **Eduardo Pisoni**: [LinkedIn](https://www.linkedin.com/in/eduardo-pisoni/)
